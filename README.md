@@ -1,4 +1,4 @@
-# Snake Eater: Premium Edition (No-Emoji)
+#***SNAKE EATER: PREMIUM****
 
 Snake Eater: Premium Edition is a modern, expanded version of the classic Snake game, built with **Python** and **Pygame**.
 
